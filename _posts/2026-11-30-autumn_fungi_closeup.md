@@ -2,11 +2,11 @@
 layout: post
 title: A closer look at the brookside
 categories: [Photoblog, Photos]
-excerpt: Fungi close-ups
+excerpt: At the Ois river in Lunz am See
 image: /images/20261130/fungi-4.jpg
 ---
 
-It's my favorite season - just look at the colours ...
+A closer look at the Ois river brookside reveals beautiful details.
 
 ![Autumn details](../images/20261130/fungi-1.jpg)
 
